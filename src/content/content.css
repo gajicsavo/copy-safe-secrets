@@ -1,0 +1,471 @@
+/**
+ * Content Script Styles - Copy-Safe Secrets
+ * Styles for floating widget, modals, and notifications
+ */
+
+/* Floating Secrets Widget */
+.css-secrets-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 350px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  z-index: 999999;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  overflow: hidden;
+  animation: slideInUp 0.3s ease;
+  transition: all 0.3s ease;
+}
+
+.css-secrets-widget.css-widget-hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.css-widget-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.css-widget-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  transition: background 0.2s;
+}
+
+.css-widget-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.css-widget-body {
+  padding: 15px;
+}
+
+.css-secrets-list-widget {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.css-secrets-list-widget li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+  color: #666;
+}
+
+.css-secrets-list-widget li:last-child {
+  border-bottom: none;
+}
+
+.css-secrets-list-widget strong {
+  color: #f44336;
+  font-weight: 600;
+}
+
+.css-widget-hint {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 12px;
+  color: #856404;
+  margin-bottom: 12px;
+}
+
+.css-copy-all-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.css-copy-all-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+}
+
+/* Secret Highlighting (kept for backwards compatibility) */
+.css-secret-highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: linear-gradient(90deg, rgba(255, 193, 7, 0.15) 0%, rgba(255, 152, 0, 0.15) 100%);
+  border: 2px solid rgba(255, 152, 0, 0.4);
+  border-radius: 4px;
+  padding: 2px 6px;
+  position: relative;
+  font-family: 'Courier New', monospace;
+  transition: all 0.3s ease;
+}
+
+.css-secret-highlight:hover {
+  background: linear-gradient(90deg, rgba(255, 193, 7, 0.25) 0%, rgba(255, 152, 0, 0.25) 100%);
+  border-color: rgba(255, 152, 0, 0.6);
+  box-shadow: 0 2px 8px rgba(255, 152, 0, 0.3);
+}
+
+.css-secret-highlight.css-copied {
+  background: linear-gradient(90deg, rgba(76, 175, 80, 0.2) 0%, rgba(76, 175, 80, 0.2) 100%);
+  border-color: rgba(76, 175, 80, 0.6);
+}
+
+.css-secret-highlight[data-secret-severity="critical"] {
+  border-color: rgba(244, 67, 54, 0.5);
+  background: linear-gradient(90deg, rgba(244, 67, 54, 0.1) 0%, rgba(244, 67, 54, 0.15) 100%);
+}
+
+.css-secret-highlight[data-secret-severity="high"] {
+  border-color: rgba(255, 152, 0, 0.5);
+}
+
+.css-secret-highlight[data-secret-severity="medium"] {
+  border-color: rgba(255, 193, 7, 0.5);
+}
+
+/* Secret Display */
+.css-secret-masked {
+  color: #333;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Action Buttons */
+.css-secret-actions {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 6px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.css-secret-highlight:hover .css-secret-actions {
+  opacity: 1;
+}
+
+.css-copy-button {
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 500;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.css-copy-button:hover {
+  background: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.css-copy-button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.css-secure-copy-btn {
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+}
+
+.css-secure-copy-btn:hover {
+  background: linear-gradient(135deg, #45a049 0%, #3d8b40 100%);
+}
+
+.css-reveal-btn,
+.css-info-btn {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Modal Overlay */
+.css-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+  animation: css-fadeIn 0.2s ease;
+}
+
+@keyframes css-fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Modal */
+.css-modal {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
+  overflow: hidden;
+  animation: css-slideUp 0.3s ease;
+}
+
+@keyframes css-slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Modal Header */
+.css-modal-header {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.css-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Modal Body */
+.css-modal-body {
+  padding: 20px;
+  max-height: 60vh;
+  overflow-y: auto;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Modal Footer */
+.css-modal-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background: #f5f5f5;
+}
+
+/* Modal Buttons */
+.css-modal-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.css-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.css-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.css-btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.css-btn-secondary:hover {
+  background: #d0d0d0;
+}
+
+.css-btn-danger {
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
+  color: white;
+}
+
+.css-btn-danger:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(244, 67, 54, 0.4);
+}
+
+/* Secret Info */
+.css-secret-info p {
+  margin: 10px 0;
+}
+
+.css-secret-info strong {
+  color: #667eea;
+}
+
+.css-severity-critical {
+  color: #f44336;
+  font-weight: 700;
+}
+
+.css-severity-high {
+  color: #ff9800;
+  font-weight: 700;
+}
+
+.css-severity-medium {
+  color: #ffc107;
+  font-weight: 700;
+}
+
+.css-warning {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  padding: 12px;
+  margin-top: 15px;
+  color: #856404;
+}
+
+/* Paste Warning */
+.css-paste-warning {
+  font-size: 14px;
+}
+
+.css-secrets-list {
+  background: #f5f5f5;
+  border-left: 3px solid #ff9800;
+  padding: 15px 15px 15px 30px;
+  margin: 15px 0;
+}
+
+.css-secrets-list li {
+  margin: 5px 0;
+  color: #f44336;
+  font-weight: 500;
+}
+
+.css-warning-text {
+  background: #ffebee;
+  border: 1px solid #f44336;
+  border-radius: 4px;
+  padding: 12px;
+  color: #c62828;
+  margin-top: 15px;
+}
+
+/* Notifications */
+.css-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  padding: 16px 20px;
+  min-width: 300px;
+  max-width: 400px;
+  z-index: 1000000;
+  opacity: 0;
+  transform: translateX(400px);
+  transition: all 0.3s ease;
+}
+
+.css-notification.css-notification-show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.css-notification-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.css-notification-message {
+  font-size: 13px;
+  color: #666;
+}
+
+.css-notification-success {
+  border-left: 4px solid #4caf50;
+}
+
+.css-notification-error {
+  border-left: 4px solid #f44336;
+}
+
+.css-notification-warning {
+  border-left: 4px solid #ff9800;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .css-modal {
+    width: 95%;
+    margin: 10px;
+  }
+
+  .css-notification {
+    right: 10px;
+    left: 10px;
+    min-width: auto;
+  }
+
+  .css-secret-actions {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .css-copy-button {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}

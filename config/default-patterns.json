@@ -1,0 +1,3476 @@
+[
+  {
+    "name": "Stripe API Key",
+    "website": "https://stripe.com",
+    "pattern": "\\b(sk_live_[0-9a-zA-Z]{24,})\\b",
+    "regexFlags": "g",
+    "category": "payment",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Stripe Restricted Key",
+    "website": "https://stripe.com",
+    "pattern": "\\b(rk_live_[0-9a-zA-Z]{24,})\\b",
+    "regexFlags": "g",
+    "category": "payment",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Stripe Test Key",
+    "website": "https://stripe.com",
+    "pattern": "\\b(sk_test_[0-9a-zA-Z]{24,})\\b",
+    "regexFlags": "g",
+    "category": "payment",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "name": "AWS Access Key",
+    "website": "https://aws.amazon.com",
+    "pattern": "\\b(AKIA[0-9A-Z]{16})\\b",
+    "regexFlags": "g",
+    "category": "cloud",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "GitHub Token",
+    "website": "https://github.com",
+    "pattern": "\\b(ghp_[0-9A-Za-z]{36,})\\b",
+    "regexFlags": "g",
+    "category": "vcs",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "GitHub OAuth Token",
+    "website": "https://github.com",
+    "pattern": "\\b(gho_[0-9A-Za-z]{36,})\\b",
+    "regexFlags": "g",
+    "category": "vcs",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "GitHub App Token",
+    "website": "https://github.com",
+    "pattern": "\\b(ghu_[0-9A-Za-z]{36,})\\b",
+    "regexFlags": "g",
+    "category": "vcs",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "GitHub Refresh Token",
+    "website": "https://github.com",
+    "pattern": "\\b(ghr_[0-9A-Za-z]{36,})\\b",
+    "regexFlags": "g",
+    "category": "vcs",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "JWT Token",
+    "website": "https://jwt.io",
+    "pattern": "\\b(eyJ[A-Za-z0-9-_]+\\.eyJ[A-Za-z0-9-_]+\\.[A-Za-z0-9-_]+)\\b",
+    "regexFlags": "g",
+    "category": "auth",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "name": "Google API Key",
+    "website": "https://cloud.google.com",
+    "pattern": "\\b(AIza[0-9A-Za-z-_]{35})\\b",
+    "regexFlags": "g",
+    "category": "cloud",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Google OAuth",
+    "website": "https://cloud.google.com",
+    "pattern": "\\b([0-9]+-[0-9A-Za-z_]{32}\\.apps\\.googleusercontent\\.com)\\b",
+    "regexFlags": "g",
+    "category": "auth",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "name": "Slack Token",
+    "website": "https://slack.com",
+    "pattern": "\\b(xox[baprs]-[0-9A-Za-z-]{10,})\\b",
+    "regexFlags": "g",
+    "category": "chat",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Slack Webhook",
+    "website": "https://slack.com",
+    "pattern": "https:\\/\\/hooks\\.slack\\.com\\/services\\/T[A-Z0-9]{8,}\\/B[A-Z0-9]{8,}\\/[A-Za-z0-9]{24,}",
+    "regexFlags": "g",
+    "category": "chat",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "OpenAI API Key",
+    "website": "https://openai.com",
+    "pattern": "\\b(sk-[A-Za-z0-9]{48,})\\b",
+    "regexFlags": "g",
+    "category": "ai",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Anthropic API Key",
+    "website": "https://anthropic.com",
+    "pattern": "\\b(sk-ant-[A-Za-z0-9-_]{95,})\\b",
+    "regexFlags": "g",
+    "category": "ai",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "SendGrid API Key",
+    "website": "https://sendgrid.com",
+    "pattern": "\\b(SG\\.[A-Za-z0-9_-]{22}\\.[A-Za-z0-9_-]{43})\\b",
+    "regexFlags": "g",
+    "category": "email",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Twilio API Key",
+    "website": "https://twilio.com",
+    "pattern": "\\b(SK[a-z0-9]{32})\\b",
+    "regexFlags": "g",
+    "category": "communication",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "NPM Token",
+    "website": "https://npmjs.com",
+    "pattern": "\\b(npm_[A-Za-z0-9]{36})\\b",
+    "regexFlags": "g",
+    "category": "package",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "Bearer Token",
+    "website": "",
+    "pattern": "\\b(Bearer\\s+[A-Za-z0-9_-]{20,})\\b",
+    "regexFlags": "g",
+    "category": "auth",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "name": "Database Connection String",
+    "website": "",
+    "pattern": "(mongodb|postgresql|mysql):\\/\\/[^\\s<>\"]+",
+    "regexFlags": "gi",
+    "category": "database",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "name": "BC2",
+    "website": "https://bitcoin-II.org",
+    "pattern": "^(bc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{11,71}|[13][a-km-zA-HJ-NP-Z1-9]{25,33})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BTC",
+    "website": "https://bitcoin.org/",
+    "pattern": "^(bc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{11,71}|[13][a-km-zA-HJ-NP-Z1-9]{25,33})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "BTC-MAIN",
+    "website": "https://bitcoin.org/",
+    "pattern": "^(bc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{11,71}|[13][a-km-zA-HJ-NP-Z1-9]{25,33})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "DFAT",
+    "website": "https://doggy.market/dfat",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOGE",
+    "website": "http://dogecoin.com/",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "DOGE-MAIN",
+    "website": "http://dogecoin.com/",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "DOGI",
+    "website": "https://dogidrc20.com/",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOSU",
+    "website": "https://www.kabosu-drc20.com/",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WEN",
+    "website": "wendrc20.com",
+    "pattern": "^[DA][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BCH",
+    "website": "https://bch.info/",
+    "pattern": "^(?:[1]{1}[a-km-zA-HJ-NP-Z1-9]{26,33}|(bitcoincash:)?(q|p)[a-z0-9]{41})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "BCH-MAIN",
+    "website": "https://bch.info/",
+    "pattern": "^(?:[1]{1}[a-km-zA-HJ-NP-Z1-9]{26,33}|(bitcoincash:)?(q|p)[a-z0-9]{41})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "LTC",
+    "website": "http://litecoin.org",
+    "pattern": "^(ltc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{11,71}|[LM3][a-km-zA-HJ-NP-Z1-9]{25,33})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "LTC-MAIN",
+    "website": "http://litecoin.org",
+    "pattern": "^(ltc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{11,71}|[LM3][a-km-zA-HJ-NP-Z1-9]{25,33})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "SOL",
+    "website": "https://solana.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "SOL-MAIN",
+    "website": "https://solana.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "W-SOL",
+    "website": "https://wormhole.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "EVM Address (BSC/ETH/Polygon/etc)",
+    "website": "https://ethereum.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "Generic API Key",
+    "website": "",
+    "pattern": "\\b(api[_-]?key[_-]?[=:]\\s*['\"]?[A-Za-z0-9_-]{20,}['\"]?)\\b",
+    "regexFlags": "gi",
+    "category": "generic",
+    "severity": "medium",
+    "enabled": true
+  },
+  {
+    "name": "HAC",
+    "website": "https://hacash.org/",
+    "pattern": "^1{1}[1-9A-HJ-NP-Za-km-z]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HACD",
+    "website": "https://www.hacash.diamonds/",
+    "pattern": "^1{1}[1-9A-HJ-NP-Za-km-z]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HACDS",
+    "website": "https://hacds.me",
+    "pattern": "^1{1}[1-9A-HJ-NP-Za-km-z]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-SOL",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "USDT-SOL",
+    "website": "https://tether.to",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "Private Key Header",
+    "website": "",
+    "pattern": "-----BEGIN\\s+(RSA\\s+)?PRIVATE\\s+KEY-----",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "critical",
+    "enabled": false
+  },
+  {
+    "name": "ADA",
+    "website": "https://www.cardano.org/en/home/",
+    "pattern": "^addr1[0-9A-Za-z]{93,98}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "ADA-MAIN",
+    "website": "https://www.cardano.org/en/home/",
+    "pattern": "^addr1[0-9A-Za-z]{93,98}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "ADM",
+    "website": "https://adamant.im/",
+    "pattern": "^U\\d{1,20}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ALGO",
+    "website": "https://algorand.foundation/",
+    "pattern": "^[A-Z2-7]{58}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ALIAS",
+    "website": "https://alias.cash",
+    "pattern": "^S[1-9A-HJ-NP-Za-km-z]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ARQ",
+    "website": "https://arqma.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{90,110}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ARRR",
+    "website": "https://pirate.black/",
+    "pattern": "^zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AYIN",
+    "website": "https://ayin.app",
+    "pattern": "^[15KL][1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BDX",
+    "website": "https://beldex.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{90,110}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BELLS",
+    "website": "https://bellscoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BQC",
+    "website": "https://bbqcoin.link",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BZE",
+    "website": "https://getbze.com/",
+    "pattern": "^bze1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CAT",
+    "website": "https://www.catcoin.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CCX",
+    "website": "https://conceal.network/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{90,110}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CHESS",
+    "website": "https://www.chesscoin032.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CHESS-MAIN",
+    "website": "https://www.chesscoin032.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CHTA",
+    "website": "https://cheetahcoin.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COMET",
+    "website": "https://thecomettoken.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COSA",
+    "website": "https://cosanta.net/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COSA-MAIN",
+    "website": "https://cosanta.net/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRC",
+    "website": "https://craftcoin.wtf/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DASH",
+    "website": "https://www.dash.org",
+    "pattern": "^[X7][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DCR",
+    "website": "https://www.decred.org/",
+    "pattern": "^D[1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DGB",
+    "website": "https://DigiByte.org",
+    "pattern": "^[DS][a-km-zA-HJ-NP-Z1-9]{25,34}$|^(dgb1)[0-9A-Za-z]{39,59}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DIVI",
+    "website": "https://www.diviproject.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOGPU",
+    "website": "https://dogegpu.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOT",
+    "website": "https://polkadot.network/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{47,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "DRGX",
+    "website": "https://dragonx.is/",
+    "pattern": "^(t[13][a-km-zA-HJ-NP-Z1-9]{20,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DYDX",
+    "website": "https://www.dydx.foundation/",
+    "pattern": "^dydx1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EPIX",
+    "website": "https://epix.zone/",
+    "pattern": "^epix1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EPIX-COSMOS",
+    "website": "https://epix.zone/",
+    "pattern": "^epix1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EPPE",
+    "website": "https://peppercore.net",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EQPAY",
+    "website": "https://equitypay.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ERG",
+    "website": "https://ergoplatform.org/en/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ERGONE",
+    "website": "https://ergone.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ESH",
+    "website": "https://eshercrypto.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FACT",
+    "website": "https://www.projectfactor.io/",
+    "pattern": "^fact1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FBX",
+    "website": "https://fairbrixcrypto.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FIRO",
+    "website": "https://firo.org/",
+    "pattern": "^(firo1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}|[aA][1-9A-HJ-NP-Za-km-z]{25,49})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FIRO-MAIN",
+    "website": "https://firo.org/",
+    "pattern": "^(firo1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}|[aA][1-9A-HJ-NP-Za-km-z]{25,49})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FIRO-SPARK",
+    "website": "https://firo.org/",
+    "pattern": "^sm1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLC",
+    "website": "https://flokicoin.org",
+    "pattern": "^fc1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLOP",
+    "website": "https://flopcoin.net/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLUX",
+    "website": "https://runonflux.io",
+    "pattern": "^(t[13][a-km-zA-HJ-NP-Z1-9]{20,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLUX-MAIN",
+    "website": "https://runonflux.io",
+    "pattern": "^(t[13][a-km-zA-HJ-NP-Z1-9]{20,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FNNC",
+    "website": "https://www.fennecblockchain.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FREED",
+    "website": "https://freedomcoin.global/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FREN",
+    "website": "https://frencoin.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FRY",
+    "website": "https://www.fryfoundation.com/",
+    "pattern": "^[A-Z2-7]{58}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FRYV1",
+    "website": "https://www.fryfoundation.com/",
+    "pattern": "^[A-Z2-7]{58}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FUSD",
+    "website": "https://www.freedomdollar.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GBYTE",
+    "website": "https://obyte.org/",
+    "pattern": "^[A-Z2-7]{20,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GBYTE-MAIN",
+    "website": "https://obyte.org/",
+    "pattern": "^[A-Z2-7]{20,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GCX",
+    "website": "https://greasycex.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GHOST",
+    "website": "https://ghostbyjohnmcafee.com/",
+    "pattern": "^[2G][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GHOST-MAIN",
+    "website": "https://ghostbyjohnmcafee.com/",
+    "pattern": "^[2G][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GLINK",
+    "website": "https://gemlink.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GMA",
+    "website": "https://gemmabot.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HMS",
+    "website": "https://hemis.tech/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HTN",
+    "website": "https://network.hoosat.fi",
+    "pattern": "^(?:hoosat:[a-z0-9]{61}|hoosat:[a-z0-9]{63})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HUSH",
+    "website": "https://hush.is",
+    "pattern": "^(t[13][a-km-zA-HJ-NP-Z1-9]{20,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "INJ",
+    "website": "https://injective.com",
+    "pattern": "^inj1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "IOTA",
+    "website": "http://iota.org/",
+    "pattern": "^iota1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "IXI",
+    "website": "https://www.ixian.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "JKC",
+    "website": "https://junk-coin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "KAS",
+    "website": "https://kaspa.org/",
+    "pattern": "^(?:kaspa:[a-z0-9]{61}|kaspa:[a-z0-9]{63})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "KLS",
+    "website": "www.karlsencoin.org",
+    "pattern": "^(?:karlsen:[a-z0-9]{61}|karlsen:[a-z0-9]{63})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LANA",
+    "website": "https://lanacoin.net/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LBW",
+    "website": "https://lebowskiscoin.xyz/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LKY",
+    "website": "https://luckycoinfoundation.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LUMOS",
+    "website": "https://lumoscore.com",
+    "pattern": "^G[ABCDEFGHIJKLMNOPQRSTUVWXYZ234567]{55}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LUNA",
+    "website": "https://www.terra.money/",
+    "pattern": "^terra1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LUNC",
+    "website": "https://terra.money",
+    "pattern": "^terra1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MEWC",
+    "website": "https://www.mewccrypto.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MMX",
+    "website": "https://mmx.network/",
+    "pattern": "^mmx1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MOVEFIT",
+    "website": "https://moveblockchain.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MOVEFIT-MAIN",
+    "website": "https://moveblockchain.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MRX",
+    "website": "https://www.metrixcoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MRX-MAIN",
+    "website": "https://www.metrixcoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MTBC",
+    "website": "https://coin.mateable.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MYT",
+    "website": "https://www.mytherrablockchain.org/",
+    "pattern": "^myt1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NAV",
+    "website": "https://nav.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NAV-MAIN",
+    "website": "https://nav.io/",
+    "pattern": "^(N[1-9A-HJ-NP-Za-km-z]{33}|xN[1-9A-HJ-NP-Za-km-z]{137}|[XY][1-9A-HJ-NP-Za-km-z]{60}|4[1-9A-HJ-NP-Za-km-z]{88})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NENG",
+    "website": "https://nengcoin.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NEOX",
+    "website": "https://www.neoxa.net/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NEXA",
+    "website": "https://www.nexa.org",
+    "pattern": "^nexa:[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{20,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NIR",
+    "website": "https://nirmata-network.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NOOK",
+    "website": "https://nintondo.io/bel-20/nook",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NXL",
+    "website": "https://nexell-ai.com",
+    "pattern": "^(?:nexellia:[a-z0-9]{61}|nexellia:[a-z0-9]{63})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PACA",
+    "website": "https://www.alphpaca.dev/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PAI",
+    "website": "https://www.paideia.im/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PART",
+    "website": "https://particl.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PART-MAIN",
+    "website": "https://particl.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PEP",
+    "website": "https://pepecoin.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PEPERG",
+    "website": "https://peperg.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PEPEW",
+    "website": "https://pepepow.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PIVX",
+    "website": "https://www.pivx.org/",
+    "pattern": "^([1-9A-HJ-NP-Za-km-z]{26,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PIVX-SHIELDED",
+    "website": "https://www.pivx.org/",
+    "pattern": "^(ps1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}|[1-9A-HJ-NP-Za-km-z]{26,50})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PRCY",
+    "website": "https://prcycoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PRCY-MAIN",
+    "website": "https://prcycoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RDD",
+    "website": "https://redd.love",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RIC",
+    "website": "https://riecoin.xyz/",
+    "pattern": "^ric1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RIC-MAIN",
+    "website": "https://riecoin.xyz/",
+    "pattern": "^ric1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RSN",
+    "website": "https://rosen.tech/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{40,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RTM",
+    "website": "https://raptoreum.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RVN",
+    "website": "https://ravencoin.org/",
+    "pattern": "^[Rr][1-9A-HJ-NP-Za-km-z]{25,34}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RXD",
+    "website": "https://radiantblockchain.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RYO",
+    "website": "https://ryo-currency.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SAL",
+    "website": "https://salvium.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SATOX",
+    "website": "https://www.satoverse.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SCASH",
+    "website": "https://scashnetwork.org/",
+    "pattern": "^scash1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,90}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SEI",
+    "website": "https://www.sei.io",
+    "pattern": "^sei1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHA",
+    "website": "https://shaicoin.com",
+    "pattern": "^sh1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHIC",
+    "website": "https://www.shibacoinshic.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SUN",
+    "website": "https://sun.io/",
+    "pattern": "^T[a-zA-Z0-9]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SYS",
+    "website": "http://syscoin.org/",
+    "pattern": "^sys1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TAJ",
+    "website": "https://tajcoin.tech/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TDC",
+    "website": "https://tidecoin.co/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "THA",
+    "website": "https://tha-chain.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TRC",
+    "website": "https://terracoin.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TRC-MAIN",
+    "website": "https://terracoin.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TRMP",
+    "website": "https://trumpow.meme/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TROLL",
+    "website": "https://trollcoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TRX",
+    "website": "https://tron.network",
+    "pattern": "^T[a-zA-Z0-9]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-TRC20",
+    "website": "https://tether.to",
+    "pattern": "^T[a-zA-Z0-9]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "USTC",
+    "website": "https://terra.money",
+    "pattern": "^terra1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,60}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "VEIL",
+    "website": "https://veil-project.com",
+    "pattern": "^sv1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "VRSC",
+    "website": "https://verus.io",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WAVES",
+    "website": "https://waves.tech/",
+    "pattern": "^3P[1-9A-HJ-NP-Za-km-z]{33}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XBT",
+    "website": "https://classicxbt.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XCCX-MAIN",
+    "website": "https://blockchaincoin.dev/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XEL",
+    "website": "https://xelis.io/",
+    "pattern": "^xel:[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{38,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XEQ",
+    "website": "https://equilibriacc.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XKR",
+    "website": "https://kryptokrona.se/en/home/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XLA",
+    "website": "https://scalaproject.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XLM",
+    "website": "https://www.stellar.org/",
+    "pattern": "^[GM][A-Z2-7]{55}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XMR",
+    "website": "https://getmonero.org/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XNA",
+    "website": "https://neurai.org",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XRP",
+    "website": "https://ripple.com/currency/",
+    "pattern": "^(r[1-9A-HJ-NP-Za-km-z]{25,34}|[XT][1-9A-HJ-NP-Za-km-z]{46,90})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "XRP-MAIN",
+    "website": "https://ripple.com/currency/",
+    "pattern": "^(r[1-9A-HJ-NP-Za-km-z]{25,34}|[XT][1-9A-HJ-NP-Za-km-z]{46,90})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": true
+  },
+  {
+    "name": "XVG",
+    "website": "http://vergecurrency.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XVG-MAIN",
+    "website": "http://vergecurrency.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{26,50}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "YEC",
+    "website": "https://y.cash/",
+    "pattern": "^([1-9A-HJ-NP-Za-km-z]{26,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZCL",
+    "website": "https://zclassic.org/",
+    "pattern": "^([1-9A-HJ-NP-Za-km-z]{26,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZEC",
+    "website": "https://z.cash/",
+    "pattern": "^([1-9A-HJ-NP-Za-km-z]{26,50}|zs1[qpzry9x8gf2tvdw0s3jn54khce6mua7l]{60,120})$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZEPH",
+    "website": "https://www.zephyrprotocol.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZRS",
+    "website": "https://www.zephyrprotocol.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZSD",
+    "website": "https://www.zephyrprotocol.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZYS",
+    "website": "https://www.zephyrprotocol.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{60,120}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BONK",
+    "website": "https://www.bonkcoin.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FARTCOIN",
+    "website": "https://fart.dev/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "IWT",
+    "website": "https://www.indowealth.group/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "JTO",
+    "website": "https://www.jito.network/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MELANIA",
+    "website": "https://melaniameme.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PENGU",
+    "website": "https://pudgypenguins.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "POT",
+    "website": "http://www.potcoin.com",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PYTH",
+    "website": "https://pyth.network/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RAY",
+    "website": "https://raydium.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RENDER",
+    "website": "http://renderfoundation.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHIRO",
+    "website": "https://shirothebuddy.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TRUMP",
+    "website": "https://gettrumpmemes.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TTC",
+    "website": "https://www.tiktok.com/@thetinychefshow?_t=8rfSMiOtzQN&_r=1",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "W",
+    "website": "https://wormhole.com/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WIF",
+    "website": "https://dogwifhat.us/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WTRC",
+    "website": "https://terracoin.io/",
+    "pattern": "^[1-9A-HJ-NP-Za-km-z]{32,44}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "0G-MAIN",
+    "website": "https://www.0gfoundation.ai/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AAVE",
+    "website": "https://app.aave.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AAVE-ERC20",
+    "website": "https://app.aave.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ADA-BEP20",
+    "website": "https://www.cardano.org/en/home/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AI",
+    "website": "https://ai-pin.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "APE",
+    "website": "https://apecoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "APE-BEP20",
+    "website": "https://apecoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "APE-ERC20",
+    "website": "https://apecoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ARB",
+    "website": "https://arbitrum.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ASTER",
+    "website": "https://www.asterdex.com/en",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AVAX",
+    "website": "https://www.avax.network/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "AVAX-CCHAIN",
+    "website": "https://www.avax.network/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BABYPEPE",
+    "website": "https://babypepe.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BAKE",
+    "website": "https://www.bakeryswap.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BCH-BEP20",
+    "website": "https://bch.info/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BNB",
+    "website": "https://www.binance.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BNB-BSC",
+    "website": "https://www.binance.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BNB-OPBNB",
+    "website": "https://www.binance.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BSB",
+    "website": "https://blockstreet.money/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BSOV",
+    "website": "https://bsovtoken.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BTC-BEP20",
+    "website": "https://bitcoin.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BTCE",
+    "website": "https://www.btconeth.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BTCP",
+    "website": "https://www.nftchina.hk/#/btcp",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CAKE",
+    "website": "https://pancakeswap.finance/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CHESS-BEP20",
+    "website": "https://www.chesscoin032.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COMP",
+    "website": "https://compound.finance/governance/comp",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COMP-BEP20",
+    "website": "https://compound.finance/governance/comp",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COMP-ERC20",
+    "website": "https://compound.finance/governance/comp",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "COSA-BEP20",
+    "website": "https://cosanta.net/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRO",
+    "website": "https://cronos-pos.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRV",
+    "website": "https://www.curve.fi/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRV-ARB20",
+    "website": "https://www.curve.fi/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRV-ERC20",
+    "website": "https://www.curve.fi/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CRV-PLG20",
+    "website": "https://www.curve.fi/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CYBER",
+    "website": "https://cyberconnect.me/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "CYBER-BEP20",
+    "website": "https://cyber.co/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DAI",
+    "website": "https://makerdao.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DAI-ERC20",
+    "website": "https://makerdao.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DMD",
+    "website": "http://bit.diamonds/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOGE-BEP20",
+    "website": "http://dogecoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOGGGO",
+    "website": "https://dogggo.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "DOGS",
+    "website": "https://caw.dog",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EFIT",
+    "website": "https://fitnessever.meme",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EGAZ",
+    "website": "https://www.eticaprotocol.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EIGEN",
+    "website": "https://www.eigencloud.xyz/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ENA",
+    "website": "https://www.ethena.fi/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ENS",
+    "website": "https://ens.domains/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "EPIX-EVM",
+    "website": "https://epix.zone/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ESH-BEP20",
+    "website": "https://eshercrypto.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETC",
+    "website": "http://ethereumclassic.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETH",
+    "website": "https://www.ethereum.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETH-ARBITRUM",
+    "website": "https://www.ethereum.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETH-BASECHAIN",
+    "website": "https://www.ethereum.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETH-MAIN",
+    "website": "https://www.ethereum.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETH-OP",
+    "website": "https://www.ethereum.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ETI",
+    "website": "https://www.eticaprotocol.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FET",
+    "website": "https://www.superintelligence.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FEVO",
+    "website": "http://flappybirdevolution.web.app/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FF",
+    "website": "https://falcon.finance/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FF-BEP20",
+    "website": "https://falcon.finance/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLOKI",
+    "website": "https://www.floki.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLOKI-BEP20",
+    "website": "https://www.floki.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLOKI-ERC20",
+    "website": "https://www.floki.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FLR",
+    "website": "https://flare.network/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FSN",
+    "website": "http://www.fusion.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FTM-BEP20",
+    "website": "http://fantom.foundation",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "FTM-MAIN",
+    "website": "http://fantom.foundation",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GALA",
+    "website": "https://gala.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GBYTE-BEP20",
+    "website": "https://obyte.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GBYTE-ERC20",
+    "website": "https://obyte.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GBYTE-PLG20",
+    "website": "https://obyte.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GMA-BASE20",
+    "website": "https://gemmacoin.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GRT",
+    "website": "https://thegraph.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "GRT-ERC20",
+    "website": "https://thegraph.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "HSAI",
+    "website": "https://healthsci.ai",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "IMX",
+    "website": "https://www.immutable.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "INJ-BEP20",
+    "website": "https://injective.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "IOTA-BEP20",
+    "website": "http://iota.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "KRM-BEP20",
+    "website": "Kuramaoficial.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "KRM-KNB20",
+    "website": "https://kuramaoficial.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LAX",
+    "website": "https://parallaxchain.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LINK",
+    "website": "https://chain.link/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LINK-BEP20",
+    "website": "https://chain.link/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LINK-ERC20",
+    "website": "https://chain.link/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LRS",
+    "website": "http://larissa.network/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "LTC-BEP20",
+    "website": "http://litecoin.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MANA",
+    "website": "https://decentraland.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MANA-ERC20",
+    "website": "https://decentraland.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MANICDOGE",
+    "website": "https://www.manicdoge.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MIRAI",
+    "website": "https://mirai.build/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MKR",
+    "website": "https://makerdao.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MKR-ERC20",
+    "website": "https://makerdao.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MORPHO",
+    "website": "https://morpho.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MORPHO-ERC20",
+    "website": "https://morpho.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MOVEFIT-BEP20",
+    "website": "https://moveblockchain.org",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MRXb",
+    "website": "https://www.metrixcoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "MRXe",
+    "website": "https://www.metrixcoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NKYC",
+    "website": "https://nonkyc.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ONDO",
+    "website": "https://ondo.finance/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "OP",
+    "website": "https://www.optimism.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "OPN-BEP20",
+    "website": "https://app.opinion.trade/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "OPN-ERC20",
+    "website": "https://app.opinion.trade/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "OSAK",
+    "website": "https://osaka.win",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "OSCAR",
+    "website": "https://oscartoken.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PAXG",
+    "website": "https://www.paxos.com/paxgold/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PAXG-ERC20",
+    "website": "https://www.paxos.com/paxgold/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PDOGE",
+    "website": "https://poordoge.net/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PEPE",
+    "website": "https://www.pepe.vip/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PHIL",
+    "website": "https://philitoken.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PIRATE-BEP20",
+    "website": "https://p.cash",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PLS",
+    "website": "https://pulsechain.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "POL",
+    "website": "https://polygon.technology/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "PRV-BEP20",
+    "website": "https://incognito.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "REDEV2",
+    "website": "https://www.redecoin.eu",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "RSR",
+    "website": "https://reserve.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "S",
+    "website": "https://soniclabs.com",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SAND",
+    "website": "https://www.sandbox.game/en/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SEI-EVM",
+    "website": "https://www.sei.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHERMIE",
+    "website": "https://shermie.xyz/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHIB",
+    "website": "https://shibatoken.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHIB-BEP20",
+    "website": "https://shibatoken.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SHIB-ERC20",
+    "website": "https://shibatoken.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SKOL",
+    "website": "https://skoleco.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "SLDX",
+    "website": "https://solidcash.xyz/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TON",
+    "website": "https://ton.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TON-BEP20",
+    "website": "https://ton.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TON-ERC20",
+    "website": "https://ton.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TSUKA",
+    "website": "https://www.dejitarutsuka.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TURBO",
+    "website": "https://turbotoken.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TURBO-ERC20",
+    "website": "https://turbotoken.io",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TUSD",
+    "website": "https://tusd.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "TUSD-BEP20",
+    "website": "https://tusd.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "UNI",
+    "website": "https://uniswap.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "UNI-BEP20",
+    "website": "https://uniswap.org/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USD1",
+    "website": "https://www.worldlibertyfinancial.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USD1-BEP20",
+    "website": "https://www.worldlibertyfinancial.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USD1-ERC20",
+    "website": "https://www.worldlibertyfinancial.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-ARB20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-AVAXC20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-BASE20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-BEP20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-ERC20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDC-PLG20",
+    "website": "https://www.circle.com/en/usdc",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-ARB20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-AVAXC20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-BEP20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-ERC20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-OP20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-OPBNB20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "USDT-PLG20",
+    "website": "https://tether.to",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "VBELLS",
+    "website": "https://bellscoin.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WAAC",
+    "website": "https://ayeayecoin.xyz/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WLFI",
+    "website": "https://www.worldlibertyfinancial.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WMC",
+    "website": "https://www.mistcoineth.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WNAV",
+    "website": "https://nav.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WPART",
+    "website": "https://particl.io/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "WXTM",
+    "website": "https://www.tari.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XCCX",
+    "website": "https://blockchaincoin.dev/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XCCX-BEP20",
+    "website": "https://blockchaincoin.dev/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XCCX-ERC20",
+    "website": "https://blockchaincoin.dev/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XCCX-PLG20",
+    "website": "https://blockchaincoin.dev/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XPL",
+    "website": "https://www.plasma.to/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XPL-BEP20",
+    "website": "https://www.plasma.to/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XPL-MAIN",
+    "website": "https://www.plasma.to/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XRP-BEP20",
+    "website": "https://ripple.com/currency/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "wGHOST",
+    "website": "https://ghostbyjohnmcafee.com/",
+    "pattern": "^0x[a-fA-F0-9]{40}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BEAM",
+    "website": "https://www.beam.mw/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "BEAMX",
+    "website": "https://www.beamxdao.org/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "JEKYLL",
+    "website": "",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "NPH",
+    "website": "https://www.beam.mw/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XDAG",
+    "website": "https://xdag.io",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XTM",
+    "website": "https://www.tari.com/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "XTM-MAIN",
+    "website": "https://www.tari.com/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "YDA",
+    "website": "https://yadacoin.io",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  },
+  {
+    "name": "ZNN",
+    "website": "https://zenon.network/",
+    "pattern": "^[A-Za-z0-9\\-]{20,200}$",
+    "regexFlags": "g",
+    "category": "crypto",
+    "severity": "low",
+    "enabled": false
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-03-11T00:00:00Z",
+  "patterns": [
+    {
+      "name": "Custom API Token",
+      "pattern": "\\b(custom_[A-Za-z0-9]{32})\\b",
+      "regexFlags": "g",
+      "category": "generic",
+      "severity": "high",
+      "enabled": true
+    },
+    {
+      "name": "Internal Auth Key",
+      "pattern": "\\b(internal_key_[A-Za-z0-9]{24})\\b",
+      "regexFlags": "g",
+      "category": "auth",
+      "severity": "critical",
+      "enabled": true
+    },
+    {
+      "name": "Development Secret",
+      "pattern": "\\b(dev_secret_[A-Za-z0-9-_]{40})\\b",
+      "regexFlags": "g",
+      "category": "generic",
+      "severity": "medium",
+      "enabled": true
+    },
+    {
+      "name": "Doge address",
+      "pattern": "^(?:D{1}[5-9A-HJ-NP-U]{1}[1-9A-HJ-NP-Za-km-z]{32}|A{1}[1-9A-HJ-NP-Za-km-z]{33})$",
+      "regexFlags": "g",
+      "category": "generic",
+      "severity": "low",
+      "enabled": true
+    }
+  ]
+}

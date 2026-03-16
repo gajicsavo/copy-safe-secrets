@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow512">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background with rounded corners -->
+  <rect width="512" height="512" rx="96" fill="url(#grad512)"/>
+
+  <!-- Shield background (security symbol) -->
+  <path d="M 256 80 L 360 128 L 360 240 Q 360 340 256 400 Q 152 340 152 240 L 152 128 Z"
+        fill="white" opacity="0.15" filter="url(#shadow512)"/>
+
+  <!-- Main lock icon -->
+  <g transform="translate(192, 176)">
+    <!-- Lock body with shadow -->
+    <rect x="16" y="80" width="128" height="96" rx="16" fill="white" opacity="0.95" filter="url(#shadow512)"/>
+
+    <!-- Lock shackle -->
+    <path d="M 40 80 L 40 48 Q 40 16 80 16 Q 120 16 120 48 L 120 80"
+          fill="none"
+          stroke="white"
+          stroke-width="14"
+          stroke-linecap="round"
+          opacity="0.95"/>
+
+    <!-- Keyhole -->
+    <circle cx="80" cy="112" r="12" fill="#2563eb"/>
+    <rect x="76" y="112" width="8" height="24" rx="4" fill="#2563eb"/>
+  </g>
+
+  <!-- Secret text pattern (masked asterisks) -->
+  <g opacity="0.4">
+    <text x="96" y="420" font-family="monospace" font-size="56" fill="white" font-weight="bold">* * * *</text>
+  </g>
+
+  <!-- Eye icon (reveal indicator) in corner -->
+  <g transform="translate(368, 64)" opacity="0.5">
+    <ellipse cx="32" cy="32" rx="40" ry="24" fill="none" stroke="white" stroke-width="8"/>
+    <circle cx="32" cy="32" r="12" fill="white"/>
+  </g>
+
+  <!-- Small shield badge bottom right -->
+  <g transform="translate(400, 400)" opacity="0.6">
+    <path d="M 32 8 L 50 14 L 50 30 Q 50 42 32 50 Q 14 42 14 30 L 14 14 Z"
+          fill="white"/>
+    <text x="24" y="34" font-family="Arial" font-size="24" fill="#2563eb" font-weight="bold">✓</text>
+  </g>
+</svg>
