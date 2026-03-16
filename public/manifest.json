@@ -10,8 +10,7 @@
     "activeTab",
     "notifications",
     "alarms",
-    "contextMenus",
-    "sidePanel"
+    "contextMenus"
   ],
   "host_permissions": [
     "<all_urls>"
@@ -19,9 +18,6 @@
   "action": {
     "default_popup": "index.html",
     "default_title": "Copy-Safe Secrets"
-  },
-  "side_panel": {
-    "default_path": "index.html"
   },
   "commands": {
     "_execute_action": {

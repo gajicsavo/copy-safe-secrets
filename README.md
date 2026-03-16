@@ -94,13 +94,56 @@ npm run build:firefox
 npm run dev
 ```
 
-## Privacy
+## Privacy Policy
 
-This extension:
-- ✅ Works completely offline (no data sent to external servers)
-- ✅ Only scans visible page content
-- ✅ Stores settings and statistics locally in your browser
-- ✅ Open-source and transparent
+**Last Updated: March 16, 2025**
+
+Copy-Safe Secrets is committed to protecting your privacy. This privacy policy explains our data practices.
+
+### Data Collection
+This extension does **NOT** collect, transmit, or share any personal data. Specifically:
+
+- ✅ **No Data Transmission**: All processing happens locally in your browser. No data is sent to external servers.
+- ✅ **No Analytics**: We don't track your usage, pages visited, or secrets detected.
+- ✅ **No Third-Party Services**: The extension doesn't communicate with any external services.
+- ✅ **No Account Required**: No registration, login, or personal information needed.
+
+### Local Storage
+The extension stores the following data **locally** in your browser using Chrome's storage API:
+
+- **Settings**: Your preferences (clipboard timeout, masking enabled, etc.)
+- **Statistics**: Count of secrets detected/copied (stored locally only)
+- **Custom Patterns**: Secret patterns you create
+- **Disabled Sites**: List of websites where you've disabled the extension
+
+This data:
+- Remains on your device only
+- Is never transmitted anywhere
+- Can be cleared by uninstalling the extension or clearing browser data
+
+### Permissions Explained
+The extension requires these permissions:
+
+- **`storage`**: Store your settings and statistics locally
+- **`clipboardWrite`**: Enable secure copy feature with auto-clear
+- **`clipboardRead`**: Detect secrets in clipboard for paste protection
+- **`activeTab`**: Scan the current page for secrets
+- **`notifications`**: Show alerts when copying/revealing secrets (currently disabled)
+- **`alarms`**: Periodic cleanup of old detection logs
+- **`contextMenus`**: Right-click menu options
+- **`<all_urls>`**: Scan any webpage for secrets (only when you're actively viewing it)
+
+### Security
+- All secret detection happens locally in your browser
+- No secrets are ever logged, transmitted, or stored in any identifiable form
+- Statistics only store counts, never actual secret values
+- Source code is open-source and auditable
+
+### Changes to Privacy Policy
+We may update this privacy policy. Changes will be reflected in the README with an updated date.
+
+### Contact
+For privacy concerns or questions, please open an issue on our GitHub repository.
 
 ## License
 
