@@ -795,7 +795,6 @@ async function resetStatistics() {
  * Get badge count for a specific tab
  */
 async function getBadgeCount(tabId) {
-  console.log("tabId", tabId)
   try {
     return new Promise((resolve) => {
       badgeAPI.getBadgeText({ tabId }, (text) => {

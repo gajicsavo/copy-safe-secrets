@@ -897,54 +897,6 @@ function App() {
               </div>
             </div>
 
-            <h4>Support Development</h4>
-            <div className="donation-section">
-              <p className="donation-text">
-                If you find this extension helpful, consider supporting its development!
-              </p>
-              <div className="crypto-addresses">
-                <div className="crypto-address-item">
-                  <div className="crypto-label">
-                    <span className="crypto-icon">₿</span>
-                    <span>Bitcoin (BTC)</span>
-                  </div>
-                  <div className="crypto-address" title="Click to copy">
-                    <code>bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh</code>
-                    <button
-                      className="copy-address-btn"
-                      onClick={() => {
-                        navigator.clipboard.writeText('bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh');
-                        alert('BTC address copied to clipboard!');
-                      }}
-                    >
-                      📋
-                    </button>
-                  </div>
-                </div>
-                <div className="crypto-address-item">
-                  <div className="crypto-label">
-                    <span className="crypto-icon">Ξ</span>
-                    <span>Ethereum (ETH)</span>
-                  </div>
-                  <div className="crypto-address" title="Click to copy">
-                    <code>0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb</code>
-                    <button
-                      className="copy-address-btn"
-                      onClick={() => {
-                        navigator.clipboard.writeText('0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb');
-                        alert('ETH address copied to clipboard!');
-                      }}
-                    >
-                      📋
-                    </button>
-                  </div>
-                </div>
-              </div>
-              <p className="donation-note">
-                <small>🙏 Thank you for your support!</small>
-              </p>
-            </div>
-
             <div className="footer">
               <div className="version">
                 <span>Version 1.0.0</span>
